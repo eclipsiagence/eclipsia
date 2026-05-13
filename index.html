@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Eclipsia — Agence de marketing premium. De l'ombre à la lumière. Stratégie de marque, gestion des réseaux sociaux et création de contenu sur-mesure." />
+  <meta name="theme-color" content="#0a1428" />
+
+  <meta property="og:title" content="Eclipsia — De l'ombre à la lumière" />
+  <meta property="og:description" content="Agence de marketing premium. Nous révélons l'identité de votre marque." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/logo-eclipsia.png" />
+
+  <title>Eclipsia — De l'ombre à la lumière</title>
+
+  <link rel="icon" type="image/png" href="assets/logo-eclipsia.png" />
+  <link rel="stylesheet" href="css/fonts.css" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="splash-active">
+
+<!-- ===== SPLASH SCREEN ===== -->
+<div class="splash" id="splash" role="dialog" aria-label="Eclipsia — Introduction">
+  <div class="splash__stars" id="splash-stars" aria-hidden="true"></div>
+
+  <!-- Scene : l'éclipse scale depuis le centre du viewport -->
+  <div class="splash__scene" id="splash-scene" aria-hidden="true">
+    <div class="splash__planet"></div>
+  </div>
+
+  <!-- Logo — profondeur indépendante, même origine de scale -->
+  <div class="splash__body" id="splash-body">
+    <img src="assets/logo-eclipsia.svg" alt="Eclipsia" class="splash__logo" />
+  </div>
+
+  <!-- Brouillard cosmique — apparaît pendant la transition -->
+  <div class="splash__fog" id="splash-fog" aria-hidden="true">
+    <div class="splash__fog-blob splash__fog-blob--1"></div>
+    <div class="splash__fog-blob splash__fog-blob--2"></div>
+    <div class="splash__fog-blob splash__fog-blob--3"></div>
+    <div class="splash__fog-blob splash__fog-blob--4"></div>
+  </div>
+
+  <!-- Éléments de transition mi-parcours -->
+  <div class="splash__mid" id="splash-mid" aria-hidden="true">
+    <div class="splash__orb"></div>
+    <p class="splash__tagline">De l'ombre à la <em>lumière</em></p>
+  </div>
+
+</div>
+
+<div id="top">
+
+    <!-- NAV -->
+    <nav class="site-nav" aria-label="Navigation principale">
+      <a href="#top" class="nav-brand" aria-label="Eclipsia — accueil">
+        <img src="assets/logo-eclipsia.svg" alt="Eclipsia" class="nav-logo" width="110" height="36" />
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <span class="nav-pill" aria-hidden="true"></span>
+        <li><a href="#adn">ADN</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#tarifs">Tarifs</a></li>
+        <li><a href="#packs">Packs</a></li>
+        <li><a href="#diagnostic">Diagnostic</a></li>
+      </ul>
+      <a href="#diagnostic" class="nav-cta">Diagnostic offert</a>
+      <button class="nav-burger" aria-label="Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+
+    <!-- HERO -->
+    <header class="hero-section" id="hero">
+      <div class="hero__bg" aria-hidden="true">
+        <div class="hero__particles" id="particles"></div>
+        <div class="hero__mktg-floats" id="mktg-floats" aria-hidden="true"></div>
+      </div>
+
+      <div class="hero__eclipse" aria-hidden="true">
+        <div class="eclipse">
+          <div class="eclipse__halo"></div>
+          <img src="assets/eclipse.png" alt="" class="eclipse__sphere" />
+        </div>
+      </div>
+
+      <div class="hero-inner reveal">
+        <h1 class="hero-title">
+          Avec Eclipsia,<br />
+          passez de l'<em>ombre</em><br />
+          à la <span class="gold-underline">lumière</span>.
+        </h1>
+
+        <p class="hero-lead">
+          Une agence de marketing qui révèle l'identité des entreprises.
+        </p>
+
+        <div class="hero-actions">
+          <a href="mailto:eclipsiagence@gmail.com?subject=Diagnostic%20offert%20—%20Eclipsia&body=Bonjour%20Elena%2C%0A%0AJ'aimerais%20b%C3%A9n%C3%A9ficier%20du%20diagnostic%20offert.%0A%0AMon%20entreprise%20%3A%20%0AMon%20activit%C3%A9%20%3A%20%0AMes%20r%C3%A9seaux%20actuels%20%3A%20%0A%0AMerci%20!" class="btn btn--gold">Diagnostic offert <span aria-hidden="true">→</span></a>
+          <a href="#adn" class="btn btn--ghost">Découvrir</a>
+        </div>
+      </div>
+
+    </header>
+
+    <!-- MARQUEE MARKETING -->
+    <div class="marquee-strip" aria-hidden="true">
+      <div class="marquee-track">
+        <div class="marquee-items">
+          <span>Social Media</span><span class="marquee-sep">✦</span>
+          <span>Content Strategy</span><span class="marquee-sep">✦</span>
+          <span>Brand Identity</span><span class="marquee-sep">✦</span>
+          <span>Reels &amp; UGC</span><span class="marquee-sep">✦</span>
+          <span>Communication Digitale</span><span class="marquee-sep">✦</span>
+          <span>Marketing Premium</span><span class="marquee-sep">✦</span>
+          <span>Instagram · TikTok · Facebook</span><span class="marquee-sep">✦</span>
+          <span>Création de Contenu</span><span class="marquee-sep">✦</span>
+        </div>
+        <div class="marquee-items" aria-hidden="true">
+          <span>Social Media</span><span class="marquee-sep">✦</span>
+          <span>Content Strategy</span><span class="marquee-sep">✦</span>
+          <span>Brand Identity</span><span class="marquee-sep">✦</span>
+          <span>Reels &amp; UGC</span><span class="marquee-sep">✦</span>
+          <span>Communication Digitale</span><span class="marquee-sep">✦</span>
+          <span>Marketing Premium</span><span class="marquee-sep">✦</span>
+          <span>Instagram · TikTok · Facebook</span><span class="marquee-sep">✦</span>
+          <span>Création de Contenu</span><span class="marquee-sep">✦</span>
+        </div>
+      </div>
+    </div>
+
+    <main>
+
+      <!-- MANIFESTE -->
+      <section class="manifeste-section" id="manifeste">
+        <div class="manifeste__photo-wrap reveal">
+          <picture>
+            <source srcset="assets/manifeste-elena.webp" type="image/webp" />
+            <img src="assets/manifeste-elena.jpg" alt="Elena Rhin, fondatrice d'Eclipsia" class="manifeste__img" />
+          </picture>
+        </div>
+        <div class="section-inner section-inner--narrow">
+          <div class="manifeste__content reveal">
+            <p class="manifeste__text">
+              Chez Eclipsia, nous ne créons pas simplement du contenu.
+              Nous vous aidons à <em>révéler votre identité</em> pour construire une image
+              forte, cohérente et différenciante.
+            </p>
+            <p class="manifeste__text manifeste__text--small">
+              Des offres sur-mesure, pour une communication qui a du sens.
+            </p>
+            <p class="manifeste__signature">— Elena Rhin, Fondatrice</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ADN -->
+      <section class="section-padded" id="adn">
+        <div class="section-floats" aria-hidden="true"></div>
+        <div class="section-inner">
+          <div class="section-head reveal">
+            <span class="eyebrow">Notre ADN</span>
+            <h2 class="section-title">Les piliers de notre<br /><em>excellence stratégique.</em></h2>
+          </div>
+
+          <div class="editorial-tiles">
+            <div class="editorial-tile reveal">
+              <div class="tile-left">
+                <span class="tile-num">01</span>
+                <h3 class="tile-name">Révélation</h3>
+              </div>
+              <p class="tile-desc">Mettre en lumière l'essence même de votre marque.</p>
+            </div>
+            <div class="editorial-tile reveal">
+              <div class="tile-left">
+                <span class="tile-num">02</span>
+                <h3 class="tile-name">Créativité</h3>
+              </div>
+              <p class="tile-desc">Des concepts audacieux qui brisent les codes.</p>
+            </div>
+            <div class="editorial-tile reveal">
+              <div class="tile-left">
+                <span class="tile-num">03</span>
+                <h3 class="tile-name">Exigence premium</h3>
+              </div>
+              <p class="tile-desc">Le souci du détail poussé jusqu'à la perfection.</p>
+            </div>
+            <div class="editorial-tile reveal">
+              <div class="tile-left">
+                <span class="tile-num">04</span>
+                <h3 class="tile-name">Sur-mesure</h3>
+              </div>
+              <p class="tile-desc">Chaque stratégie est une pièce unique.</p>
+            </div>
+            <div class="editorial-tile reveal">
+              <div class="tile-left">
+                <span class="tile-num">05</span>
+                <h3 class="tile-name">Sens</h3>
+              </div>
+              <p class="tile-desc">Des actions alignées avec vos valeurs.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SERVICES -->
+      <section class="section-padded section-warm" id="services">
+        <div class="section-floats section-floats--warm" aria-hidden="true"></div>
+        <div class="section-inner">
+          <div class="section-head reveal">
+            <span class="eyebrow">Expertises</span>
+            <h2 class="section-title">Au-delà du<br /><em>simple marketing.</em></h2>
+          </div>
+
+          <!-- Bloc A : Réseaux sociaux -->
+          <article class="service service--phone reveal">
+            <div class="service__media">
+              <div class="iphone-mockup" role="img" aria-label="Aperçu du compte Instagram d'Eclipsia sur mobile">
+                <div class="iphone-frame">
+                  <div class="iphone-screen">
+                    <div class="iphone-island" aria-hidden="true"></div>
+                    <div class="iphone-wallpaper" style="background-image:url('eclipsia-instagram.webp')"></div>
+                    <div class="iphone-home-bar" aria-hidden="true"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="service__body">
+              <span class="eyebrow eyebrow--gold">01 — Réseaux sociaux</span>
+              <h3 class="service__title">Gestion des réseaux sociaux</h3>
+              <p class="service__lead">
+                Les réseaux sociaux ne sont pas qu'un outil de visibilité. Ils sont un moyen
+                d'exprimer qui vous êtes et de créer un lien réel avec votre audience.
+              </p>
+              <ul class="service__points">
+                <li><strong>Identité de marque forte</strong> — un univers cohérent et reconnaissable.</li>
+                <li><strong>Contenu créatif</strong> — chaque publication pensée pour marquer.</li>
+                <li><strong>Format adapté</strong> — Reels, TikTok, UGC qui performent.</li>
+                <li><strong>Présence stratégique</strong> — alignée avec votre cible.</li>
+                <li><strong>Accompagnement humain</strong> — chaque projet ajusté avec vous.</li>
+              </ul>
+              <div class="tags">
+                <span class="tag">Reels</span>
+                <span class="tag">TikTok</span>
+                <span class="tag">UGC</span>
+                <span class="tag">Instagram</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Bloc B : Stratégie globale -->
+          <article class="service service--reverse reveal">
+            <div class="service__media service__media--photo">
+              <picture>
+                <source srcset="assets/elena-2.webp" type="image/webp" />
+                <img src="assets/elena-2.jpg" alt="Elena Rhin, fondatrice d'Eclipsia" />
+              </picture>
+            </div>
+            <div class="service__body">
+              <span class="eyebrow eyebrow--gold">02 — Stratégie globale</span>
+              <h3 class="service__title">Une vision qui dépasse<br />le digital.</h3>
+              <p class="service__lead">
+                Flyers, cartes de visite, supports publicitaires, vidéos UGC… une
+                stratégie globale et cohérente, du print au pixel.
+              </p>
+              <ul class="service__points">
+                <li><strong>Print premium</strong> — flyer, affiche, carte de visite.</li>
+                <li><strong>Supports événementiels</strong> — voile, panneau, signalétique.</li>
+                <li><strong>Vidéo UGC</strong> — production avec Elena devant la caméra.</li>
+                <li><strong>Direction artistique</strong> — chartes &amp; univers visuels.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- TARIFS À LA CARTE -->
+      <section class="section-padded" id="tarifs">
+        <div class="section-floats" aria-hidden="true"></div>
+        <div class="section-inner section-inner--narrow">
+          <div class="section-head reveal section-head--center">
+            <span class="eyebrow">Prestations</span>
+            <h2 class="section-title">Tarifs à la carte.</h2>
+            <p class="section-lead">Une grille transparente pour des prestations ponctuelles.</p>
+          </div>
+
+          <ul class="tarifs__list reveal">
+            <li class="tarifs__row">
+              <span class="tarifs__label">Création publication photo</span>
+              <span class="tarifs__dots" aria-hidden="true"></span>
+              <span class="tarifs__price">30 €</span>
+            </li>
+            <li class="tarifs__row">
+              <span class="tarifs__label">Création vidéo courte (Reel / TikTok)</span>
+              <span class="tarifs__dots" aria-hidden="true"></span>
+              <span class="tarifs__price">60 €</span>
+            </li>
+            <li class="tarifs__row">
+              <span class="tarifs__label">Création vidéo UGC <em>(avec Elena)</em></span>
+              <span class="tarifs__dots" aria-hidden="true"></span>
+              <span class="tarifs__price">150 €</span>
+            </li>
+            <li class="tarifs__row">
+              <span class="tarifs__label">Support print (flyer, affiche, carte de visite…)</span>
+              <span class="tarifs__dots" aria-hidden="true"></span>
+              <span class="tarifs__price">120 €</span>
+            </li>
+            <li class="tarifs__row">
+              <span class="tarifs__label">Support publicitaire (voile, panneau…)</span>
+              <span class="tarifs__dots" aria-hidden="true"></span>
+              <span class="tarifs__price">120 €</span>
+            </li>
+          </ul>
+
+          <p class="tarifs__note reveal">
+            Tarifs dégressifs selon le volume mensuel et la durée d'engagement.<br />
+            Une <em>offre personnalisée</em> est définie ensemble selon vos besoins.
+          </p>
+
+          <div class="tarifs__cta reveal" style="text-align:center;margin-top:2.5rem;">
+            <a class="btn btn--gold" href="mailto:eclipsiagence@gmail.com?subject=Demande%20de%20devis%20—%20Eclipsia&body=Bonjour%20Elena%2C%0A%0AJ'aimerais%20obtenir%20un%20devis%20personnalis%C3%A9.%0A%0AMon%20entreprise%20%3A%20%0AMes%20besoins%20%3A%20%0A%0AMerci%20!">
+              Demander mon devis <span aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- PACKS -->
+      <section class="section-padded section-warm" id="packs">
+        <div class="section-floats section-floats--warm" aria-hidden="true"></div>
+        <div class="section-inner">
+          <div class="section-head reveal section-head--center">
+            <span class="eyebrow">Investissement mensuel</span>
+            <h2 class="section-title">Quatre packs,<br /><em>une seule exigence.</em></h2>
+          </div>
+
+          <div class="bento-grid">
+
+            <!-- Avancé — featured, 5/8 cols -->
+            <article class="bento-card bento-card--featured reveal">
+              <div class="bento-deco" aria-hidden="true"></div>
+              <div class="bento-header">
+                <span class="bento-badge">Avancé</span>
+                <span class="bento-badge bento-badge--star">✦ Le plus choisi</span>
+                <a class="btn btn--gold btn--sm bento-btn" href="mailto:eclipsiagence@gmail.com?subject=Pack%20Avanc%C3%A9%20—%20Eclipsia">Choisir <span aria-hidden="true">→</span></a>
+              </div>
+              <div class="bento-body">
+                <div class="bento-price-wrap">
+                  <span class="bento-from">À partir de</span>
+                  <div class="bento-price">296 €<span class="bento-suffix">/mois</span></div>
+                </div>
+                <ul class="bento-features">
+                  <li><span class="bento-check" aria-hidden="true"></span>Gestion des 3 réseaux sociaux</li>
+                  <li><span class="bento-check" aria-hidden="true"></span>10 à 12 publications par mois</li>
+                  <li><span class="bento-check" aria-hidden="true"></span>Instagram · Facebook · TikTok</li>
+                  <li><span class="bento-check" aria-hidden="true"></span><strong>Stratégie marketing incluse</strong></li>
+                </ul>
+              </div>
+            </article>
+
+            <!-- Lancement — 3/8 cols -->
+            <article class="bento-card reveal">
+              <div class="bento-header">
+                <span class="bento-badge">Lancement</span>
+                <a class="btn btn--ghost btn--sm bento-btn" href="mailto:eclipsiagence@gmail.com?subject=Pack%20Lancement%20—%20Eclipsia">Choisir <span aria-hidden="true">→</span></a>
+              </div>
+              <span class="bento-from">À partir de</span>
+              <div class="bento-price">96 €<span class="bento-suffix">/mois</span></div>
+              <ul class="bento-features">
+                <li><span class="bento-check" aria-hidden="true"></span>Création &amp; gestion des réseaux</li>
+                <li><span class="bento-check" aria-hidden="true"></span>4 publications par mois</li>
+                <li><span class="bento-check" aria-hidden="true"></span>Instagram · Facebook · TikTok</li>
+              </ul>
+            </article>
+
+            <!-- Débutant — 4/8 cols -->
+            <article class="bento-card reveal">
+              <div class="bento-header">
+                <span class="bento-badge">Débutant</span>
+                <a class="btn btn--ghost btn--sm bento-btn" href="mailto:eclipsiagence@gmail.com?subject=Pack%20D%C3%A9butant%20—%20Eclipsia">Choisir <span aria-hidden="true">→</span></a>
+              </div>
+              <span class="bento-from">À partir de</span>
+              <div class="bento-price">192 €<span class="bento-suffix">/mois</span></div>
+              <ul class="bento-features">
+                <li><span class="bento-check" aria-hidden="true"></span>Création &amp; gestion des réseaux</li>
+                <li><span class="bento-check" aria-hidden="true"></span>8 publications par mois</li>
+                <li><span class="bento-check" aria-hidden="true"></span>Instagram · Facebook · TikTok</li>
+              </ul>
+            </article>
+
+            <!-- Expert — 4/8 cols -->
+            <article class="bento-card reveal">
+              <div class="bento-header">
+                <span class="bento-badge">Expert</span>
+                <a class="btn btn--ghost btn--sm bento-btn" href="mailto:eclipsiagence@gmail.com?subject=Pack%20Expert%20—%20Eclipsia">Choisir <span aria-hidden="true">→</span></a>
+              </div>
+              <span class="bento-from">À partir de</span>
+              <div class="bento-price">392 €<span class="bento-suffix">/mois</span></div>
+              <ul class="bento-features">
+                <li><span class="bento-check" aria-hidden="true"></span>Gestion des 3 réseaux sociaux</li>
+                <li><span class="bento-check" aria-hidden="true"></span>12 publications dont <strong>1 vidéo UGC</strong></li>
+                <li><span class="bento-check" aria-hidden="true"></span>Instagram · Facebook · TikTok</li>
+                <li><span class="bento-check" aria-hidden="true"></span><strong>Stratégie marketing incluse</strong></li>
+              </ul>
+            </article>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- RÉSEAUX SOCIAUX -->
+      <section class="section-padded section-warm" id="reseaux">
+        <div class="section-inner">
+          <div class="section-header reveal">
+            <span class="eyebrow eyebrow--gold">Nos réseaux</span>
+            <h2 class="section-title">Suivez-nous<br /><em>sur les réseaux.</em></h2>
+            <p class="section-sub">Découvrez nos dernières créations et inspirations sur Instagram.</p>
+          </div>
+
+          <!-- Widget Behold.so — flux Instagram en direct -->
+          <!-- SETUP : va sur https://behold.so → connecte @eclipsiagence → copie ton Widget ID et remplace WIDGET_ID_ICI ci-dessous -->
+          <div class="behold-wrap reveal">
+            <div id="behold-widget-WIDGET_ID_ICI"></div>
+          </div>
+
+          <div class="social-feed__cta reveal">
+            <a href="https://www.instagram.com/eclipsiagence?igsh=N3BxbDJndDhzbmlt" target="_blank" rel="noopener noreferrer" class="btn btn--gold btn--large">
+              Voir toutes nos publications →
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- DIAGNOSTIC -->
+      <section class="diagnostic-section reveal" id="diagnostic">
+        <div class="section-floats" aria-hidden="true"></div>
+        <div class="diagnostic__bg" aria-hidden="true">
+          <img src="assets/eclipse.png" alt="" class="diagnostic__eclipse" />
+        </div>
+        <div class="section-inner section-inner--narrow">
+          <span class="eyebrow eyebrow--center">Diagnostic offert</span>
+          <h2 class="diagnostic-title">
+            Prêt à sortir de<br /><em>l'ombre</em> ?
+          </h2>
+          <p class="diagnostic-lead">
+            Vous ne savez pas par où commencer ? Votre communication vous semble inefficace ?
+            Eclipsia analyse votre situation actuelle et identifie les axes d'amélioration —
+            <strong>sans engagement</strong>.
+          </p>
+          <div class="diagnostic-ctas">
+            <a class="btn btn--gold btn--large"
+               href="mailto:eclipsiagence@gmail.com?subject=Demander%20mon%20diagnostic">
+              Demander mon diagnostic <span aria-hidden="true">→</span>
+            </a>
+            <a class="btn btn--ghost btn--large" href="tel:+33695510793">
+              06 95 51 07 93
+            </a>
+          </div>
+          <p class="diagnostic-email">
+            ou écrivez directement à <a href="mailto:eclipsiagence@gmail.com">eclipsiagence@gmail.com</a>
+          </p>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+      <div class="section-inner">
+        <div class="footer__top">
+          <div class="footer__brand">
+            <img src="assets/logo-eclipsia.svg" alt="Eclipsia" class="footer-logo" width="160" height="54" />
+            <p class="footer__tagline">De l'ombre à la lumière.</p>
+          </div>
+
+          <div class="footer__col">
+            <h4>Navigation</h4>
+            <ul>
+              <li><a href="#adn">Notre ADN</a></li>
+              <li><a href="#services">Services</a></li>
+              <li><a href="#tarifs">Tarifs</a></li>
+              <li><a href="#packs">Packs</a></li>
+              <li><a href="#diagnostic">Diagnostic offert</a></li>
+            </ul>
+          </div>
+
+          <div class="footer__col">
+            <h4>Contact</h4>
+            <ul>
+              <li><a href="mailto:eclipsiagence@gmail.com">eclipsiagence@gmail.com</a></li>
+              <li><a href="tel:+33695510793">06 95 51 07 93</a></li>
+            </ul>
+          </div>
+
+          <div class="footer__col">
+            <h4>Suivez-nous</h4>
+            <ul>
+              <li><a href="https://www.instagram.com/eclipsiagence" target="_blank" rel="noopener">Instagram</a></li>
+              <li><a href="https://www.tiktok.com/@eclipsiagence?_r=1&_t=ZN-96KTuLwwRvi" target="_blank" rel="noopener">TikTok</a></li>
+              <li><a href="https://www.facebook.com/share/1RosY67Rjn/?mibextid=wwXIfr" target="_blank" rel="noopener">Facebook</a></li>
+            </ul>
+          </div>
+
+          <div class="footer__col">
+            <h4>Légal</h4>
+            <ul>
+              <li><a href="mentions-legales.html">Mentions légales</a></li>
+              <li><a href="cgv.html">CGV</a></li>
+              <li><a href="politique-de-confidentialite.html">Politique de confidentialité</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer__bottom">
+          <span>© 2026 Eclipsia · From Shadow to Light.</span>
+          <span class="footer__italic">Artistic Marketing for the Modern Era.</span>
+        </div>
+      </div>
+    </footer>
+
+</div>
+
+<script src="js/main.js" defer></script>
+<!-- Behold.so — Instagram live feed -->
+<script>
+  (function(){
+    var d=document,s=d.createElement('script');
+    s.src='https://w.behold.so/widget.js';
+    s.async=true;
+    d.head.appendChild(s);
+  })();
+</script>
+</body>
+</html>
